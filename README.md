@@ -13,14 +13,8 @@ Fundador da **TGT Mídia**, agência parceira oficial da Anthropic no Claude Par
 ## Em produção
 
 - **[bigAI](https://usebigai.com)**: SaaS que reúne os principais geradores de vídeo, imagem, música e narração com IA (Kling, Seedance, Veo, Suno e outros) numa assinatura só.
-- **Atlas**: meu centro de comando. Next.js 15 orquestrando mais de 25 agentes (Claude, Codex, OpenCode, Ollama), cada um dono de um cliente ou de uma função, conversando entre si por uma fila de tarefas. SSE em tempo real, memória em SQLite, agendador, voz local com palavra de ativação, leitura do WhatsApp com alerta no celular e deploy atômico que volta sozinho se o health check falhar.
+- **Atlas**: o sistema que roda a minha operação. Next.js 15 orquestrando mais de 25 agentes (Claude, Codex, OpenCode, Ollama), cada um dono de um cliente ou de uma função, trabalhando em paralelo por uma fila de tarefas. Vigia mais de 160 páginas e 18 domínios o tempo todo e, quando algo quebra, um agente investiga e me entrega a causa. SSE em tempo real, memória em SQLite, agendador, voz local com palavra de ativação e deploy atômico que volta sozinho se o health check falhar.
 - **Cash Control**: ERP multiempresa que substitui um sistema legado em PHP. Vendas, propostas, PDV, estoque, financeiro, DRE, comissões, ponto e notas fiscais (NF-e, NFC-e, NFS-e). Node 24, Next.js e Postgres com RLS por empresa, 2FA, cofre de segredos, auditoria, idempotência nas emissões e revisão de segurança antes de cada release.
-- **Cockpit**: o escritório digital do time de marketing (~10 pessoas): agentes de IA, tarefas sincronizadas com o Trello, vendas dos checkouts em tempo real e registro de cada ação.
-- **Monitores**: mais de 160 páginas e 18 domínios vigiados o tempo todo (status, conteúdo, SSL, vencimento) e grupos de WhatsApp que se recriam sozinhos quando enchem. Quando algo quebra, um agente investiga e me entrega a causa.
-- **Automação de Instagram**: a cada post novo, um robô monta o fluxo de DM e a resposta automática aos comentários.
-- **Viral Hunter**: caça posts e reels virais do Instagram e do Facebook como referência de conteúdo. Next.js no Cloudflare Workers + Graph API da Meta.
-- **Apresentações mensais**: Next.js 16 + Prisma + Postgres. O RH preenche os dados e sai o deck, o PPTX editável e o PDF.
-- **WhatsApp Cloud API**: webhook com validação de assinatura e envio pela Graph API, integrado ao Chatwoot.
 
 ## Como eu trabalho
 
