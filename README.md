@@ -13,7 +13,7 @@ Fundador da **TGT Mídia**, agência parceira oficial da Anthropic no Claude Par
 ## Em produção
 
 - **[bigAI](https://usebigai.com)**: SaaS que reúne os principais geradores de vídeo, imagem, música e narração com IA (Kling, Seedance, Veo, Suno e outros) numa assinatura só.
-- **Atlas**: o sistema que roda a minha operação. Next.js 15 orquestrando mais de 25 agentes (Claude, Codex, OpenCode, Ollama), cada um dono de um cliente ou de uma função, trabalhando em paralelo por uma fila de tarefas. Vigia mais de 160 páginas e 18 domínios o tempo todo e, quando algo quebra, um agente investiga e me entrega a causa. SSE em tempo real, memória em SQLite, agendador, voz local com palavra de ativação e deploy atômico que volta sozinho se o health check falhar.
+- **[Atlas](https://eulo.info/v3)**: o sistema que roda a minha operação. Next.js 15 orquestrando mais de 25 agentes (Claude, Codex, OpenCode, Ollama), cada um dono de um cliente ou de uma função, trabalhando em paralelo por uma fila de tarefas. Vigia mais de 160 páginas e 18 domínios o tempo todo e, quando algo quebra, um agente investiga e me entrega a causa. SSE em tempo real, memória em SQLite, agendador, voz local com palavra de ativação e deploy atômico que volta sozinho se o health check falhar.
 - **[Cash Control](https://cashcontrol.eulo.info)**: ERP multiempresa que substitui um sistema legado em PHP. Vendas, propostas, PDV, estoque, financeiro, DRE, comissões, ponto e notas fiscais (NF-e, NFC-e, NFS-e). Node 24, Next.js e Postgres com RLS por empresa, 2FA, cofre de segredos, auditoria, idempotência nas emissões e revisão de segurança antes de cada release.
 
 ## Como eu trabalho
