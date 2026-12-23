@@ -6,7 +6,7 @@ Florianópolis, SC · [olorenzopimentel@gmail.com](mailto:olorenzopimentel@gmail
 
 Eu construo e opero, do banco de dados ao deploy, o software que faz três marcas de saúde conhecidas no Brasil inteiro venderem: páginas, funis, checkouts, integrações com a Meta e o WhatsApp. Em volta disso montei uma operação em que agentes de IA trabalham comigo todos os dias: escrevem, monitoram, corrigem e me avisam quando algo cai.
 
-Fundador da **TGT Mídia**, agência parceira oficial da Anthropic no Claude Partner Network, e criador do **[bigAI](https://usebigai.com)**.
+Fundador da **[TGT Mídia](https://tgtmidia.com.br/)**, agência parceira oficial da Anthropic no Claude Partner Network, e criador do **[bigAI](https://usebigai.com)**.
 
 **1.429 contribuições no GitHub em 2026.**
 
