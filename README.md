@@ -1,41 +1,45 @@
 # Lorenzo Pimentel
 
-**Desenvolvedor Full-Stack · Automação com IA** — Next.js · TypeScript · Vercel · Supabase · Claude
+**Engenheiro full-stack · sistemas com agentes de IA em produção**
 
 Florianópolis, SC · [olorenzopimentel@gmail.com](mailto:olorenzopimentel@gmail.com) · Instagram [@eulo.ia](https://instagram.com/eulo.ia)
 
-Responsável por todas as páginas, funis e integrações de três marcas nacionalmente conhecidas na área da saúde, do código ao deploy. Também construo sistemas internos com agentes de IA que automatizam operação, monitoramento e relatórios.
+Eu construo e opero, do banco de dados ao deploy, o software que faz três marcas de saúde conhecidas no Brasil inteiro venderem: páginas, funis, checkouts, integrações com a Meta e o WhatsApp. Em volta disso montei uma operação em que agentes de IA trabalham comigo todos os dias: escrevem, monitoram, corrigem e me avisam quando algo cai.
 
 Fundador da **TGT Mídia**, agência parceira oficial da Anthropic no Claude Partner Network, e criador do **[bigAI](https://usebigai.com)**.
 
-## O que eu construí
+**1.429 contribuições no GitHub em 2026.**
 
-- **[bigAI](https://usebigai.com)**: SaaS brasileiro que reúne os principais geradores de vídeo, imagem, música e narração com IA (Kling, Seedance, Veo, Suno e outros) numa assinatura só.
-- **Atlas**: painel em Next.js 15 que orquestra mais de 25 agentes de IA (Claude, Codex, OpenCode, Ollama), cada um especialista num cliente ou função. Chat em tempo real (SSE), memória em SQLite, fila de tarefas, agendador, deploy atômico com rollback e acesso via Cloudflare Tunnel. Tem voz local (TTS e palavra de ativação) e lê o WhatsApp para mandar os alertas urgentes no celular.
-- **Cash Control**: ERP multiempresa em produção, que substitui um sistema legado em PHP: vendas, propostas, PDV, estoque, financeiro, DRE, comissões, ponto e notas fiscais (NF-e, NFC-e, NFS-e). Node 24, Next.js e Postgres com RLS, 2FA, cofre de segredos, auditoria e testes E2E.
-- **Cockpit**: painel multiusuário do time de marketing (~10 pessoas) com agentes de IA, tarefas integradas ao Trello, vendas dos checkouts e registro de atividade.
-- **Apresentações mensais**: sistema em Next.js 16 + Prisma + Postgres em que o RH preenche os dados e sai o deck, o PPTX editável e o PDF, com login por papel.
-- **Monitor de Grupos**: checa grupos de WhatsApp e páginas a cada poucos minutos, cria grupos novos quando um enche e alerta se uma página, o pixel ou a entrada de leads cai.
-- **Viral Hunter**: encontra posts e reels virais do Instagram e do Facebook como referência de conteúdo. Next.js no Cloudflare Workers + Graph API da Meta.
-- **Automação de Instagram**: robô que, a cada post novo, monta o fluxo de DM e a resposta automática aos comentários a partir de modelos.
-- **WhatsApp Cloud API**: webhook com validação de assinatura e envio pela Graph API, integrados ao Chatwoot.
+## Em produção
+
+- **[bigAI](https://usebigai.com)**: SaaS que reúne os principais geradores de vídeo, imagem, música e narração com IA (Kling, Seedance, Veo, Suno e outros) numa assinatura só.
+- **Atlas**: meu centro de comando. Next.js 15 orquestrando mais de 25 agentes (Claude, Codex, OpenCode, Ollama), cada um dono de um cliente ou de uma função, conversando entre si por uma fila de tarefas. SSE em tempo real, memória em SQLite, agendador, voz local com palavra de ativação, leitura do WhatsApp com alerta no celular e deploy atômico que volta sozinho se o health check falhar.
+- **Cash Control**: ERP multiempresa que substitui um sistema legado em PHP. Vendas, propostas, PDV, estoque, financeiro, DRE, comissões, ponto e notas fiscais (NF-e, NFC-e, NFS-e). Node 24, Next.js e Postgres com RLS por empresa, 2FA, cofre de segredos, auditoria, idempotência nas emissões e revisão de segurança antes de cada release.
+- **Cockpit**: o escritório digital do time de marketing (~10 pessoas): agentes de IA, tarefas sincronizadas com o Trello, vendas dos checkouts em tempo real e registro de cada ação.
+- **Monitores**: mais de 160 páginas e 18 domínios vigiados o tempo todo (status, conteúdo, SSL, vencimento) e grupos de WhatsApp que se recriam sozinhos quando enchem. Quando algo quebra, um agente investiga e me entrega a causa.
+- **Automação de Instagram**: a cada post novo, um robô monta o fluxo de DM e a resposta automática aos comentários.
+- **Viral Hunter**: caça posts e reels virais do Instagram e do Facebook como referência de conteúdo. Next.js no Cloudflare Workers + Graph API da Meta.
+- **Apresentações mensais**: Next.js 16 + Prisma + Postgres. O RH preenche os dados e sai o deck, o PPTX editável e o PDF.
+- **WhatsApp Cloud API**: webhook com validação de assinatura e envio pela Graph API, integrado ao Chatwoot.
+
+## Como eu trabalho
+
+- Deploy só com build validado, troca atômica e rollback automático.
+- Typecheck e testes no CI; E2E nos fluxos que mexem com dinheiro e nota fiscal.
+- Segurança revisada por um agente dedicado antes de ir para o ar.
+- Se não está monitorado, não está em produção.
 
 ## Código aberto
 
 - **[atlas-agent-toolkit](https://github.com/olorenzolo/atlas-agent-toolkit)**: módulos TypeScript sem dependências extraídos do Atlas: busca de memória por relevância, fila de tarefas entre agentes e contagem de tokens por dia e modelo. Com testes.
-- **[endobras](https://github.com/olorenzolo/endobras)**: landing page em HTML.
 
-O código dos sistemas em produção (Atlas, Cockpit, páginas dos clientes) é privado.
+O código dos sistemas em produção é privado.
 
 ## Stack
 
 | Área | Ferramentas |
 | --- | --- |
-| Front-end e full-stack | Next.js (App Router), React, TypeScript, Prisma |
-| Infra e deploy | Vercel, Cloudflare (Workers, Tunnel, DNS), Linux, SQLite, Postgres, Supabase |
-| IA e automação | Claude / Claude Code, agentes de IA, MCP, cron e monitores com alerta |
-| Integrações | Pixel e Graph API da Meta, WhatsApp (oficial e não oficial), checkouts, webhooks |
-
-## Estudando agora
-
-**AI Automation Engineer**: programa de 16 semanas (out/2026 a fev/2027) em IA aplicada e engenharia de software.
+| Front-end e full-stack | Next.js (App Router), React, TypeScript, Node.js, Prisma, Drizzle |
+| Dados e infra | Postgres, Supabase, SQLite, Vercel, Cloudflare (Workers, Tunnel, DNS), Linux, systemd |
+| IA | Claude / Claude Code, Codex, MCP, agentes multi-modelo, voz local (TTS) |
+| Integrações | Graph API e Pixel da Meta, WhatsApp (oficial e não oficial), checkouts, webhooks, NF-e |
