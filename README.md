@@ -11,11 +11,13 @@ Fundador da **TGT Mídia**, agência parceira oficial da Anthropic no Claude Par
 ## O que eu construí
 
 - **[bigAI](https://usebigai.com)**: SaaS brasileiro que reúne os principais geradores de vídeo, imagem, música e narração com IA (Kling, Seedance, Veo, Suno e outros) numa assinatura só.
-- **Atlas**: painel em Next.js 15 que orquestra mais de 20 agentes de IA (Claude, Codex, OpenCode, Ollama), cada um especialista num cliente ou função. Chat em tempo real (SSE), memória em SQLite, fila de tarefas, agendador, deploy atômico com rollback e acesso via Cloudflare Tunnel.
+- **Atlas**: painel em Next.js 15 que orquestra mais de 25 agentes de IA (Claude, Codex, OpenCode, Ollama), cada um especialista num cliente ou função. Chat em tempo real (SSE), memória em SQLite, fila de tarefas, agendador, deploy atômico com rollback e acesso via Cloudflare Tunnel. Tem voz local (TTS e palavra de ativação) e lê o WhatsApp para mandar os alertas urgentes no celular.
+- **Cash Control**: ERP multiempresa em produção, que substitui um sistema legado em PHP: vendas, propostas, PDV, estoque, financeiro, DRE, comissões, ponto e notas fiscais (NF-e, NFC-e, NFS-e). Node 24, Next.js e Postgres com RLS, 2FA, cofre de segredos, auditoria e testes E2E.
 - **Cockpit**: painel multiusuário do time de marketing (~10 pessoas) com agentes de IA, tarefas integradas ao Trello, vendas dos checkouts e registro de atividade.
 - **Apresentações mensais**: sistema em Next.js 16 + Prisma + Postgres em que o RH preenche os dados e sai o deck, o PPTX editável e o PDF, com login por papel.
 - **Monitor de Grupos**: checa grupos de WhatsApp e páginas a cada poucos minutos, cria grupos novos quando um enche e alerta se uma página, o pixel ou a entrada de leads cai.
 - **Viral Hunter**: encontra posts e reels virais do Instagram e do Facebook como referência de conteúdo. Next.js no Cloudflare Workers + Graph API da Meta.
+- **Automação de Instagram**: robô que, a cada post novo, monta o fluxo de DM e a resposta automática aos comentários a partir de modelos.
 - **WhatsApp Cloud API**: webhook com validação de assinatura e envio pela Graph API, integrados ao Chatwoot.
 
 ## Código aberto
